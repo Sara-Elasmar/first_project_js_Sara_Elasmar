@@ -162,6 +162,18 @@ console.log(choosing);
 
     }else if (choosing.toLowerCase == "changing the password ") {
         alert("welcome!")
+
+        while (true) {
+            
+            let reEnterEm = prompt("please enter your email")
+
+            if (reEnterEm == theEmail) {
+                alert("correct email, you may chnage your password")
+            }else {
+                alert("wrong email")
+            }
+            break
+        }
     }
 }
 
@@ -203,8 +215,8 @@ console.log(choosing);
 //             ? Password:
 //             -// // Check if the entered password is associated with the previously entered email.
 
-//         * If the user chooses to change the password:
-//             - They must enter their existing Email in the Database.
+//         ? If the user chooses to change the password:
+//             -// //They must enter their existing Email in the Database.
 
 //         * After the user logs in, display the amount they have in their bank (user's choice) and offer them services:
 //             # Logout:
