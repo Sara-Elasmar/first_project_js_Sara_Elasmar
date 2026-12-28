@@ -54,24 +54,53 @@ console.log(choosing);
 
         break
         }
+
+        
+        let theEmail = []
+        console.log(theEmail);
+
+        while (true) {
+           
+        let email = prompt("enter your email")
+
+        if (email == ``) {
+        alert("you must enter your email")
+        }else if (email == ` `) {
+        alert("email shouldnt have any trailing spaces")
+        }else if (email != email.slice(0).toLowerCase()) {
+            alert("email must be all lowercased")
+        }else if (email.length < 10 && !email.includes(` `)) {
+            alert("email should have at least 10 characters")
+        }else if (/^[a-zA-Z0-9][a-zA-Z0-9]$/i.test(email) && !email.includes("@")){
+            alert("email must have only one special character" )
+        }
+        // }else if (){
+        //     alert("email must have any spaces in the middle" )
+        // }
+
+        console.log(email);
+        theEmail.push(email)
+
+        break
+        }
 }
-}
+
 
 //         * If the user c²hooses to sign up, here are the details they must enter:
 //             ? Name (Full):
-//             -Check for leading or trailing spaces.
-//             -The first letter should be capitalized.
+//             -// // Check for leading or trailing spaces.
+//             -// // The first letter should be capitalized.
 //             - After each space, the first letter should remain capitalized.
-//             -Check that all other characters are in lowercase.
-//             -Do not save the Name if it has less than 5 characters (excluding spaces).
-//             -Do not save the Name if it contains numbers, "@", or similar special characters.
+//             -// // Check that all other characters are in lowercase.
+//             -// // Do not save the Name if it has less than 5 characters (excluding spaces).
+//             -// // Do not save the Name if it contains numbers, "@", or similar special characters.
 
-//             * Email: 
-//             -Check for leading or trailing spaces.
-//             -Convert all letters to lowercase.
+//             ? Email: 
+//             -// // Check for leading or trailing spaces.
+//             -// // Convert all letters to lowercase.
 //             - Do not save the Email if it has spaces in the middle.
-//             -Do not save the Email if it has fewer than 10 characters (excluding spaces).
-//             -Do not save the Email if it does not contain exactly one "@" symbol.
+//             -// // Do not save the Email if it has fewer than 10 characters (excluding spaces).
+//             -// // Do not save the Email if it does not contain exactly one "@" symbol.
 //             - Ensure the email is unique.
 
 //             * Age:
