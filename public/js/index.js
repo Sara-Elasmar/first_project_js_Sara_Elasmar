@@ -160,7 +160,21 @@ console.log(choosing);
             break
         }
 
-    }else if (choosing.toLowerCase == "changing the password ") {
+        alert("your amout is 2000")
+
+        while (true) {
+            let offer = prompt("choose: Logout, Withdraw Money, Deposit Money, Take a Loan, Invest, History")
+            console.log(offer);
+
+             if (offer.toLowerCase() == "Logout") {
+                prompt("choose: Logout, Withdraw Money, Deposit Money, Take a Loan, Invest, History")
+             }else if (offer.toLowerCase() == "Withdraw Money") {
+                
+             }
+
+        }
+
+    }else if (choosing.toLowerCase == "changing the password") {
         alert("welcome!")
 
         while (true) {
@@ -219,8 +233,8 @@ console.log(choosing);
 //             -// //They must enter their existing Email in the Database.
 
 //         * After the user logs in, display the amount they have in their bank (user's choice) and offer them services:
-//             # Logout:
-//             - If the user chooses this option, they are logged out and offered the option, as at the beginning, to sign up, log in, or change the password.
+//             ? Logout:
+//             -// //If the user chooses this option, they are logged out and offered the option, as at the beginning, to sign up, log in, or change the password.
             
 //             # Withdraw Money:
 //             - If the user chooses this option, they can withdraw an amount from their bank (not exceeding the available amount).
