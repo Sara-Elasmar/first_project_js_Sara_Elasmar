@@ -137,6 +137,28 @@ console.log(choosing);
         }
 
 
+    }else if (choosing.toLowerCase() == "logging in") {
+        alert("welcome to the log in!")
+
+        while (true) {
+
+            let checke = prompt("enter your email")
+            if (checke == theEmail) {
+                alert("welcome!")
+            }else {
+                alert("this email doesnt exist")
+                break
+            }
+
+            let checkp = prompt("enter your password")
+            if (checkp == pass) {
+                alert("welcome!")
+            }else {
+                alert("this password doesnt exist")
+                break
+            }
+            break
+        }
 
     }else if (choosing.toLowerCase == "changing the password ") {
         alert("welcome!")
@@ -174,12 +196,12 @@ console.log(choosing);
 //             ? Password_confirmed:
 //             -// // The user must re-enter their exact password; otherwise, they are blocked.
 
-//         * If the user chooses to log in, here are the details they must enter:
-//             * Email:
-//             - Check if the email exists in our Database.
+//         ? If the user chooses to log in, here are the details they must enter:
+//             ? Email:
+//             -// // Check if the email exists in our Database.
             
-//             * Password:
-//             - Check if the entered password is associated with the previously entered email.
+//             ? Password:
+//             -// // Check if the entered password is associated with the previously entered email.
 
 //         * If the user chooses to change the password:
 //             - They must enter their existing Email in the Database.
