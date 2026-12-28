@@ -9,12 +9,12 @@
 //     + If the user only writes "exit," they exit the current process, and the choice question is asked again.
 
 
-        let profile = {
-            theName: null,
-            email: null,
-            age: null,
-            password: null
-        }
+        // let profile = {
+        //     finalName: [],
+        //     finalEmail: [],
+        //     finalAge: [],
+        //     finalePassword: []
+        // }
         
 alert("welcome in!")
 
@@ -47,16 +47,43 @@ console.log(choosing);
             alert("the name should have at least 5 characters")
         }else if (nom.match(/\d/g) || /^[a-zA-Z0-9][a-zA-Z0-9]$/i.test(nom)) {
             alert("name must not have special characters or numbers")
+            break
         }
 
-        console.log(nom);
+        console.log(nom)
         theName.push(nom)
 
-        break
+        }
+
+        let theEmail = []
+        console.log(theEmail);
+
+        while (true) {
+           
+        let email = prompt("enter your email")
+
+        if (email == ``) {
+        alert("you must enter your email")
+        }else if (email == ` `) {
+        alert("email shouldnt have any trailing spaces")
+        }else if (email != email.slice(0).toLowerCase()) {
+            alert("email must be all lowercased")
+        }else if (email.length < 10 && !email.includes(` `)) {
+            alert("email should have at least 10 characters")
+        }else if (/^[a-zA-Z0-9][a-zA-Z0-9]$/i.test(email) && !email.includes("@")){
+            alert("email must have only one special character" )
+        }else if (email.includes(" ")){
+            alert("email must have any spaces in the middle" )
+            break
+        }
+
+        console.log(email)
+        theEmail.push(email)
+
         }
 
         let theAge = []
-        console.log(theAge);
+        console.log(theAge)
 
         while (true) {
 
@@ -64,24 +91,57 @@ console.log(choosing);
 
             if (age == ``) {
         alert("you must enter your age")
-        }else if (age == ` `) {
-        alert("age shouldnt have any trailing spaces")
+        }else if (age == ` ` && age.includes(" ")) {
+        alert("age shouldnt have any spaces")
         }else if ((!age.match(/\d/g))) {
             alert("you must only enter numbers")
         }else if (age > 0 || age.length > 3) {
             alert("valid age")
         }else {
             alert("unvalid input")
+            break
         }
 
-        console.log(age);
+        console.log(age)
         theAge.push(age)
 
-        break
         }
+
+        let pass = []
+        console.log(pass);
+        
+        while (true) {
+            
+            let password = prompt("enter your password")
+
+            if  (password == ``) {
+        alert("you must enter your password")
+        }else if (password == ` ` && password.includes(" ")) {
+        alert("password shouldnt have any spaces")
+        }else if (/^[a-zA-Z0-9][a-zA-Z0-9]$/i.test(password)) {
+            alert("password must not have special characters")
+        }else if (password.length < 8) {
+            alert("password should have at least 8 characters")
+            break
+        }
+        console.log(password)
+        pass.push(password)
+
+        let reEnter = prompt("enter your password again")
+
+        if (reEnter != password) {
+            alert("wrong password, youre blocked")
+        }else {
+            alert("correct password")
+        }
+        }
+
+
+
+    }else if (choosing.toLowerCase == "changing the password ") {
+        alert("welcome!")
     }
 }
-
 
 //         * If the user c²hooses to sign up, here are the details they must enter:
 //             ? Name (Full):
@@ -95,30 +155,30 @@ console.log(choosing);
 //             ? Email: 
 //             -// // Check for leading or trailing spaces.
 //             -// // Convert all letters to lowercase.
-//             - Do not save the Email if it has spaces in the middle.
+//             -// //Do not save the Email if it has spaces in the middle.
 //             -// // Do not save the Email if it has fewer than 10 characters (excluding spaces).
 //             -// // Do not save the Email if it does not contain exactly one "@" symbol.
 //             - Ensure the email is unique.
 
 //             ? Age:
-//             - Check for leading, trailing, or middle spaces.
+//             -// //Check for leading, trailing, or middle spaces.
 //             -// //Verify that only digits are entered.
 //             -// // Do not save the Age if it has 0 characters, or if it has 3 characters or more.
 
-//             * Password:
-//             -Check for leading or trailing spaces.
-//             - Do not save the Password if it has spaces in the middle.
-//             - Require at least one special character from the set: ["@", "#", "-", "+", "*", "/"].
-//             - Require at least 7 characters to confirm the password.
+//             ? Password:
+//             -// // Check for leading or trailing spaces.
+//             -// //Do not save the Password if it has spaces in the middle.
+//             -// // Require at least one special character from the set: ["@", "#", "-", "+", "*", "/"].
+//             -// // Require at least 7 characters to confirm the password.
 
-//             * Password_confirmed:
-//             - The user must re-enter their exact password; otherwise, they are blocked.
+//             ? Password_confirmed:
+//             -// // The user must re-enter their exact password; otherwise, they are blocked.
 
 //         * If the user chooses to log in, here are the details they must enter:
-//             # Email:
+//             * Email:
 //             - Check if the email exists in our Database.
             
-//             # Password:
+//             * Password:
 //             - Check if the entered password is associated with the previously entered email.
 
 //         * If the user chooses to change the password:
