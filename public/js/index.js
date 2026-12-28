@@ -169,7 +169,7 @@ console.log(choosing);
              if (offer.toLowerCase() == "Logout") {
                 prompt("choose: Logout, Withdraw Money, Deposit Money, Take a Loan, Invest, History")
              }else if (offer.toLowerCase() == "Withdraw Money") {
-                
+                alert("you can Withdraw Money")
              }
 
         }
