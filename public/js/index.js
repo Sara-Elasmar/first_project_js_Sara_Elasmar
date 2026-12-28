@@ -55,34 +55,31 @@ console.log(choosing);
         break
         }
 
-        
-        let theEmail = []
-        console.log(theEmail);
+        let theAge = []
+        console.log(theAge);
 
         while (true) {
-           
-        let email = prompt("enter your email")
 
-        if (email == ``) {
-        alert("you must enter your email")
-        }else if (email == ` `) {
-        alert("email shouldnt have any trailing spaces")
-        }else if (email != email.slice(0).toLowerCase()) {
-            alert("email must be all lowercased")
-        }else if (email.length < 10 && !email.includes(` `)) {
-            alert("email should have at least 10 characters")
-        }else if (/^[a-zA-Z0-9][a-zA-Z0-9]$/i.test(email) && !email.includes("@")){
-            alert("email must have only one special character" )
+            let age = prompt("enter your age")
+
+            if (age == ``) {
+        alert("you must enter your age")
+        }else if (age == ` `) {
+        alert("age shouldnt have any trailing spaces")
+        }else if ((!age.match(/\d/g))) {
+            alert("you must only enter numbers")
+        }else if (age > 0 || age.length > 3) {
+            alert("valid age")
+        }else {
+            alert("unvalid input")
         }
-        // }else if (){
-        //     alert("email must have any spaces in the middle" )
-        // }
 
-        console.log(email);
-        theEmail.push(email)
+        console.log(age);
+        theAge.push(age)
 
         break
         }
+    }
 }
 
 
@@ -103,19 +100,19 @@ console.log(choosing);
 //             -// // Do not save the Email if it does not contain exactly one "@" symbol.
 //             - Ensure the email is unique.
 
-//             * Age:
+//             ? Age:
 //             - Check for leading, trailing, or middle spaces.
-//             -Verify that only digits are entered.
-//             -Do not save the Age if it has 0 characters, or if it has 3 characters or more.
+//             -// //Verify that only digits are entered.
+//             -// // Do not save the Age if it has 0 characters, or if it has 3 characters or more.
 
 //             * Password:
 //             -Check for leading or trailing spaces.
 //             - Do not save the Password if it has spaces in the middle.
-//             -Require at least one special character from the set: ["@", "#", "-", "+", "*", "/"].
-//             -Require at least 7 characters to confirm the password.
+//             - Require at least one special character from the set: ["@", "#", "-", "+", "*", "/"].
+//             - Require at least 7 characters to confirm the password.
 
 //             * Password_confirmed:
-//             -The user must re-enter their exact password; otherwise, they are blocked.
+//             - The user must re-enter their exact password; otherwise, they are blocked.
 
 //         * If the user chooses to log in, here are the details they must enter:
 //             # Email:
